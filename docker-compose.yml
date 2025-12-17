@@ -1,0 +1,13 @@
+version: '3.8'
+services:
+    mysql:
+        image: mysql:8
+        environment:
+            MYSQL_ROOT_PASSWORD: root
+            MYSQL_DATABASE: rindegastos
+        ports:
+            - '3306:3306'
+    mongo:
+        image: mongo
+        ports:
+            - '27017:27017'
