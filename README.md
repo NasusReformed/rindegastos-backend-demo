@@ -36,3 +36,7 @@ docker-compose up -d
 npm install
 npm run start:dev
 ```
+
+## Notes
+
+This project was built as a technical demo inspired by Rindegastos to showcase backend architecture, validation and API documentation.
